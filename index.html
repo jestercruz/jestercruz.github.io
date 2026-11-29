@@ -5,7 +5,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <!-- Explain the page to search engines and browsers. -->
-  <meta name="description" content="A computer science ePortfolio featuring an Android inventory application and planned enhancements in software engineering, algorithms, and databases.">
+  <meta name="description" content="CS 499 ePortfolio showcasing completed Android InventoryManager enhancements in software engineering, algorithms, and databases, with code review and narratives.">
   <meta name="theme-color" content="#0b1728">
   <title>Computer Science ePortfolio | CS 499</title>
   <!-- Load the stylesheet from the same GitHub Pages repository. -->
@@ -15,7 +15,7 @@
   <!-- Let keyboard and screen-reader users skip the navigation menu. -->
   <a class="skip-link" href="#main-content">Skip to content</a>
 
-  <!-- Keep navigation within one simple, responsive page for the first milestone. -->
+  <!-- Keep all capstone sections accessible from one responsive navigation menu. -->
   <header class="site-header">
     <div class="container nav-layout">
       <a class="brand" href="#top" aria-label="Computer Science ePortfolio home">
@@ -43,13 +43,13 @@
           <p class="hero-subtitle">From hardware debugging to software engineering.</p>
           <div class="hero-actions">
             <a class="button button-primary" href="#project">Explore the project <span aria-hidden="true">↗</span></a>
-            <a class="button button-secondary" href="#enhancements">View enhancement plan</a>
+            <a class="button button-secondary" href="#enhancements">View enhancements</a>
           </div>
           <p class="hero-note">Bachelor of Science in Computer Science · Southern New Hampshire University</p>
         </div>
-        <!-- Display a roadmap instead of an invented app screenshot or fabricated metrics. -->
+        <!-- Summarize the three completed enhancements without inventing metrics or screenshots. -->
         <aside class="hero-panel" aria-label="Capstone development overview">
-          <div class="panel-heading"><span class="panel-mark" aria-hidden="true"></span> Project roadmap <span class="panel-label">PLANNING</span></div>
+          <div class="panel-heading"><span class="panel-mark" aria-hidden="true"></span> Capstone progress <span class="panel-label">ENHANCED</span></div>
           <div class="panel-rule"></div>
           <p class="panel-project">InventoryManager</p>
           <p class="panel-description">One Android application. Three connected areas of improvement.</p>
@@ -58,7 +58,7 @@
             <li><span class="step-index">02</span><span>Algorithms and data structures<small>Restocking prioritization</small></span></li>
             <li><span class="step-index">03</span><span>Databases<small>Reliable inventory history</small></span></li>
           </ol>
-          <div class="panel-footer">Project enhancements will be published as the course progresses.</div>
+          <div class="panel-footer">All three enhancements are implemented and tested; narratives are available below.</div>
         </aside>
       </div>
     </section>
@@ -72,7 +72,7 @@
         </div>
         <div class="body-copy">
           <p>I am completing my Bachelor of Science in Computer Science at Southern New Hampshire University. My interests include application development, software design, automation, and solving real-world problems through technology.</p>
-          <p>This portfolio will show not only what an application does, but also how I review its design, evaluate trade-offs, test changes, and improve the software over time.</p>
+          <p>This portfolio documents how I reviewed the original application, evaluated design trade-offs, tested changes, and improved its architecture, algorithms, and data integrity.</p>
         </div>
       </div>
     </section>
@@ -102,7 +102,7 @@
             <div class="tech-list" aria-label="Project technologies">
               <span>Java</span><span>Android Studio</span><span>SQLite</span>
             </div>
-            <p class="project-footnote">Original source code and before-and-after comparisons will be linked here as the capstone progresses.</p>
+            <p class="project-footnote">The enhancement narratives are publicly available below. Source-code links point to a private repository and require access permission.</p>
           </div>
         </div>
       </div>
@@ -149,103 +149,68 @@
     <!-- Match the assignment's exact three enhancement categories. -->
     <section class="section" id="enhancements" aria-labelledby="enhancements-title">
       <div class="container">
-        <p class="section-label">03 / PLANNED ENHANCEMENTS</p>
-        <h2 id="enhancements-title">Three ways to make the application better.</h2>
-        <p class="section-intro">Each enhancement builds on the original Android project and addresses a different computer science competency.</p>
+        <p class="section-label">03 / COMPLETED ENHANCEMENTS</p>
+        <h2 id="enhancements-title">Three connected improvements to InventoryManager.</h2>
+        <p class="section-intro">These completed enhancements build on one Android application and demonstrate distinct computing competencies. Each narrative explains the design choices, tests, and lessons learned.</p>
         <div class="card-grid">
-          <!-- Showcase the completed software engineering enhancement. -->
+          <!-- Enhancement One: Describe the completed architectural refactor and link its narrative. -->
           <article class="enhancement-card">
-            <!-- Identify the enhancement category. -->
             <div class="card-number">01 <span>ENGINEERING</span></div>
-          
-            <!-- Display the enhancement title. -->
             <h3>Software Engineering &amp; Design</h3>
-          
-            <!-- Describe the implemented architectural improvements. -->
-            <p>
-              Refactored InventoryManager using a ViewModel, service,
-              and repository architecture to separate application
-              responsibilities. Improved stock adjustment validation,
-              error handling, and automated unit testing.
-            </p>
-          
-            <!-- Link directly to the completed enhancement branch. -->
-            <p>
-              <a href="https://github.com/jestercruz/InventoryManager-CS499/tree/module3-software-design"
-                 target="_blank"
-                 rel="noopener noreferrer">
-                View Enhanced Source Code
-              </a>
-            </p>
-
-            <!-- Link to the completed Software Engineering narrative PDF. -->
-            <p>
-              <!-- Open the narrative in a new browser tab. -->
-              <a href="software-engineering-narrative.pdf"
-                 target="_blank"
-                 rel="noopener noreferrer">
-                Read Enhancement Narrative
-              </a>
-            </p>
-
-            <!-- Report the enhancement's current status. -->
-            <div class="card-bottom">Completed · Module Three</div>
+            <p>Refactored inventory adjustments into a ViewModel, service, and repository architecture. Added input validation, clearer error handling, and unit tests to make business logic easier to maintain and verify.</p>
+            <!-- The course repository is private; only authorized viewers can open the branch. -->
+            <p><a href="https://github.com/jestercruz/InventoryManager-CS499/tree/module3-software-design" target="_blank" rel="noopener noreferrer">View Source (Access Required)</a></p>
+            <!-- Open the published enhancement narrative in a separate tab. -->
+            <p><a href="software-engineering-narrative.pdf" target="_blank" rel="noopener noreferrer">Read Enhancement One Narrative (PDF)</a></p>
+            <div class="card-bottom">Completed · Narrative published</div>
           </article>
 
+          <!-- Enhancement Two: Showcase restocking prioritization and its supporting narrative. -->
           <article class="enhancement-card">
             <div class="card-number">02 <span>ALGORITHMS</span></div>
             <h3>Algorithms &amp; Data Structures</h3>
-            <p>Implement an efficient restocking-priority feature using a bounded priority queue, with documented complexity and correctness tests.</p>
-            <div class="card-bottom">Planned · Module Four</div>
+            <p>Implemented a bounded priority queue to identify the ten most urgent inventory shortages. Added deterministic tie-breaking, complexity analysis, and automated tests for correctness and edge cases.</p>
+            <!-- The algorithm implementation is in a private, milestone-specific branch. -->
+            <p><a href="https://github.com/jestercruz/InventoryManager-CS499/tree/module4-algorithms" target="_blank" rel="noopener noreferrer">View Source (Access Required)</a></p>
+            <!-- Use the PDF filename confirmed in the GitHub Pages repository. -->
+            <p><a href="algorithms-narrative.pdf" target="_blank" rel="noopener noreferrer">Read Enhancement Two Narrative (PDF)</a></p>
+            <div class="card-bottom">Completed · Narrative published</div>
           </article>
+
+          <!-- Enhancement Three: Showcase durable stock updates and movement history. -->
           <article class="enhancement-card">
             <div class="card-number">03 <span>DATA</span></div>
             <h3>Databases</h3>
-            <p>Expand SQLite storage to include reorder thresholds and stock movement history, using transactions and data-integrity checks.</p>
-            <div class="card-bottom">Planned · Module Five</div>
+            <p>Extended SQLite with a stock-movement history, indexed retrieval, and non-destructive schema migration. Used transactions to keep quantity updates and history entries consistent, with tests for rollback and data integrity.</p>
+            <!-- The database implementation is in a private, milestone-specific branch. -->
+            <p><a href="https://github.com/jestercruz/InventoryManager-CS499/tree/module5-database" target="_blank" rel="noopener noreferrer">View Source (Access Required)</a></p>
+            <!-- Use the PDF filename confirmed in the GitHub Pages repository. -->
+            <p><a href="database-narrative.pdf" target="_blank" rel="noopener noreferrer">Read Enhancement Three Narrative (PDF)</a></p>
+            <div class="card-bottom">Completed · Narrative published</div>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- Reserve visible navigation targets for all final-project components without dead links. -->
+    <!-- Track published portfolio materials and remaining capstone deliverables. -->
     <section class="section section-tinted" id="roadmap" aria-labelledby="roadmap-title">
       <div class="container">
-        <p class="section-label">04 / CAPSTONE ROADMAP</p>
-        <h2 id="roadmap-title">What this portfolio will include</h2>
-        <p class="section-intro">This portfolio documents the progression of my CS 499 capstone, including completed work and remaining deliverables.</p>
+        <p class="section-label">04 / PUBLICATION STATUS</p>
+        <h2 id="roadmap-title">Published work and next steps</h2>
+        <p class="section-intro">The code-review video and all three enhancement narratives are published. The professional self-assessment remains to be completed.</p>
         
         <!-- Show the current publication status of each capstone deliverable. -->
-        <div class="deliverables" aria-label="Capstone portfolio progress">
-        
-          <!-- Module Four: The recorded code review is published. -->
-          <div>
-            <span class="deliverable-check" aria-hidden="true">✓</span>
-            <span>Code review video</span>
-            <strong>Published</strong>
-          </div>
-        
-          <!-- Module Five: The software engineering narrative is available online. -->
-          <div>
-            <span class="deliverable-check" aria-hidden="true">✓</span>
-            <span>Software engineering enhancement narrative</span>
-            <strong>Published</strong>
-          </div>
-        
-          <!-- The remaining enhancement materials are not yet published. -->
-          <div>
-            <span class="deliverable-check" aria-hidden="true">→</span>
-            <span>Algorithms and database enhancements</span>
-            <strong>Pending publication</strong>
-          </div>
-        
-          <!-- The professional self-assessment will be completed later. -->
-          <div>
-            <span class="deliverable-check" aria-hidden="true">→</span>
-            <span>Professional self-assessment</span>
-            <strong>Planned</strong>
-          </div>
-        
+        <div class="deliverables" aria-label="Capstone portfolio publication status">
+          <!-- The recorded code-review video is linked from the Code Review section. -->
+          <div><span class="deliverable-check" aria-hidden="true">✓</span><span>Code-review video</span><strong>Published</strong></div>
+          <!-- All three narrative PDFs are now uploaded to this GitHub Pages repository. -->
+          <div><span class="deliverable-check" aria-hidden="true">✓</span><span>Software engineering narrative</span><strong>Published</strong></div>
+          <div><span class="deliverable-check" aria-hidden="true">✓</span><span>Algorithms narrative</span><strong>Published</strong></div>
+          <div><span class="deliverable-check" aria-hidden="true">✓</span><span>Database narrative</span><strong>Published</strong></div>
+          <!-- This coursework repository stays private by the portfolio owner's choice. -->
+          <div><span class="deliverable-check" aria-hidden="true">→</span><span>Source code repository</span><strong>Private</strong></div>
+          <!-- Do not mark the final self-assessment as complete before it is written and published. -->
+          <div><span class="deliverable-check" aria-hidden="true">→</span><span>Professional self-assessment</span><strong>Planned</strong></div>
         </div>
 
       </div>
