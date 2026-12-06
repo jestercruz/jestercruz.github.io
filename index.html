@@ -13,33 +13,67 @@
 </head>
 <body>
   <!-- Let keyboard and screen-reader users skip the navigation menu. -->
-  <a class="skip-link" href="#main-content">Skip to content</a>
+  <a class="skip-link" href="#assessment">Skip to content</a>
 
-  <!-- Keep all capstone sections accessible from one responsive navigation menu. -->
-  <header class="site-header">
-    <div class="container nav-layout">
-      <a class="brand" href="#assessment" aria-label="Computer Science ePortfolio home">
-        <span class="brand-icon" aria-hidden="true">CS</span>
-        <span>Computer Science <strong>ePortfolio</strong></span>
-      </a>
-      <nav aria-label="Primary navigation">
-        <a href="#assessment">Self-assessment</a><a href="#project">Source code</a><a href="#review">Code review</a><a href="#enhancements">Narratives</a>
-      </nav>
-    </div>
-  </header>
-  <main id="main-content">
-    <!-- Lead with the assessment so the reader meets the author before the project. -->
-    <section id="assessment" aria-labelledby="intro">
-      <div class="hero"><div class="container opening">
-        <p class="eyebrow">Southern New Hampshire University · CS 499</p>
-        <h1>Jester Cruz</h1><p class="hero-subtitle">From hardware debugging to software engineering</p>
-      </div></div>
+  <!-- Size the navigation and introduction together so the assessment starts below the fold. -->
+  <div class="cover" id="top">
+    <header class="site-header">
+      <div class="container nav-layout">
+        <a class="brand" href="#top" aria-label="Computer Science ePortfolio home">
+          <span class="brand-icon" aria-hidden="true">CS</span>
+          <span>Computer Science <strong>ePortfolio</strong></span>
+        </a>
+        <!-- These anchors also work without JavaScript. -->
+        <nav aria-label="Primary navigation">
+          <a href="#assessment">Self-assessment</a>
+          <a href="#project">Source code</a>
+          <a href="#review">Code review</a>
+          <a href="#enhancements">Enhancements</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Introduce the author and provide shortcuts to the assessment and project. -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span>SNHU · CS 499 Capstone</p>
+          <h1 id="hero-title">Jester Cruz</h1>
+          <p class="hero-subtitle">From hardware debugging to software engineering.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#assessment">Read my self-assessment <span aria-hidden="true">↓</span></a>
+            <a class="button button-secondary" href="#project">Explore the project</a>
+          </div>
+          <p class="hero-note">Bachelor of Science in Computer Science · Southern New Hampshire University</p>
+        </div>
+
+        <!-- Each row leads directly to the corresponding narrative card. -->
+        <aside class="hero-panel" aria-label="Featured capstone project">
+          <div class="panel-heading"><span class="panel-mark" aria-hidden="true"></span>Capstone project <span class="panel-label">JAVA · ANDROID · SQLITE</span></div>
+          <div class="panel-rule"></div>
+          <p class="panel-project">InventoryManager</p>
+          <p class="panel-description">One Android application, three enhancements.</p>
+          <ol class="mini-steps">
+            <li><a href="#design"><span class="step-index">01</span><span>Software design and engineering<small>Separating stock adjustments from the screen</small></span></a></li>
+            <li><a href="#algorithms"><span class="step-index">02</span><span>Algorithms and data structures<small>Ranking the ten largest shortages</small></span></a></li>
+            <li><a href="#databases"><span class="step-index">03</span><span>Databases<small>Recording stock changes in SQLite</small></span></a></li>
+          </ol>
+        </aside>
+      </div>
+      <!-- Provide an explicit scroll destination for mouse and keyboard users. -->
+      <a class="scroll-cue" href="#assessment">Professional self-assessment <span aria-hidden="true">↓</span></a>
+    </section>
+  </div>
+
+  <main>
+    <!-- Place the complete assessment before the source, recording, and narratives. -->
+    <section id="assessment" aria-labelledby="intro" tabindex="-1">
       <div class="container reading"><h2 id="intro">Professional Self-Assessment</h2>
 <p class="links"><a href="files/Professional-Self-Assessment.docx">Professional Self-Assessment (Word)</a> · <a href="files/Professional-Self-Assessment.pdf">Professional Self-Assessment (PDF)</a></p><p>When a circuit board fails a test, one of the first things I want to know is what the test actually measured. A failure tells me where to start looking. It can take several more measurements to determine what went wrong and whether a repair corrected it. Working as a debug technician taught me to make that distinction. My computer science coursework at Southern New Hampshire University taught me to apply that reasoning to software. I can also design the system to make failures easier to investigate.</p>
 <h3>Working with people who need different answers</h3>
 <p>One example of collaboration (Outcome 1) comes from troubleshooting a unit after a tester shared its alarm history. I compared the reported antenna fault with voltage and cable continuity measurements. Those readings narrowed the investigation, but they could not establish whether the unit received a usable signal. That distinction matters when a tester, technician, and engineer have to decide what to check next or whether replacing a part is justified.</p>
 <p>In CS 499, I practiced making my own work available for that kind of review. I recorded a walkthrough of the original application, explained where responsibilities overlapped, and identified safeguards worth keeping. My instructor highlighted how clearly I connected the code to its behavior across all three categories. In this portfolio, I carry that approach forward by pairing each design decision with evidence a reviewer can inspect.</p>
-<p>What I explain depends on who needs to make the decision (Outcome 2). A developer reviewing my restocking algorithm needs to know which item the code removes when two shortages tie. An inventory manager needs to know whether a large shortage should take priority over a smaller shortage of a critical part. In the feedback for Enhancement Three, my instructor highlighted how the ranked list helps users decide what to replenish. I explain the limits of that rule in the algorithms narrative so readers can judge whether it fits their inventory needs.</p>
+<p>What I explain depends on who needs to make the decision (Outcome 2). A developer reviewing my restocking algorithm needs to know which item the code removes when two shortages tie. An inventory manager needs to know whether a large shortage should take priority over a smaller shortage of a critical part. In the feedback for Enhancement Three, my instructor highlighted how the ranked list helps users decide what to replenish. That feedback made me think about how I would explain the recommendation to someone placing an order. The list ranks shortages by quantity. A supervisor may still need to give a critical part priority.</p>
 <h3>What changed during my degree</h3>
 <p>In CS 465, I worked on the Travlr application as its trip data moved from a JSON file to MongoDB and became available through an Express API. When a request returned an empty list, I could use Postman to inspect the response separately from the page that displayed it. That experience gave me a practical reason to separate presentation, request handling, and database access. Each boundary gave me another place to check my assumptions.</p>
 <p>In CS 410, tracing assembly instructions back to C++ helped me understand what the computer actually does with a comparison or a branch. In CS 405, working through integer overflow and input validation made me more careful about the assumptions behind even a simple calculation. I now ask what happens at the largest allowed value, what an unexpected input could change, and where a rule must be enforced if a user bypasses the interface.</p>
@@ -53,7 +87,7 @@
 <h3>Where I want to take this work</h3>
 <p>Building this portfolio made me more comfortable explaining what I would change in my own earlier work. I am pursuing software engineering roles where my experience with electronics, testing, and troubleshooting can help me build dependable applications, particularly in automation and systems that interact with hardware. I also plan to study artificial intelligence at the graduate level. Whatever the application, I want the next person investigating a problem to have enough evidence to understand what happened and decide what to do next.</p>
 <h3>Use of AI</h3>
-<p>I used OpenAI ChatGPT to help draft and organize this self-assessment, compare the project versions, revise code comments, and review the portfolio against the course rubric. The enhancement narratives describe how I used it during development.</p>
+<p>I used OpenAI ChatGPT to help draft, check for grammar, and organize this self-assessment. The enhancement narratives describe how I used it during development.</p>
 </div></section> 
     <!-- Serve the original and final snapshots here so access survives repository privacy changes. -->
     <section class="section section-tinted" id="project" aria-labelledby="source-title"><div class="container">
@@ -68,60 +102,53 @@
       <p class="section-intro">I recorded this review before making the enhancements. It introduces the original workflow, the problems I identified, and the changes I planned. The narratives below explain how those plans developed during implementation.</p>
       <a class="button button-primary" href="https://youtu.be/XuXaRn5sp_Y">Watch the code review on YouTube · 23 min 16 sec</a>
     </div></section>
-    <!-- Let readers open each narrative inline or download the same material. -->
-    <section class="section section-tinted" id="enhancements" aria-labelledby="n-title"><div class="container">
-      <p class="section-label">03 / ENHANCEMENT NARRATIVES</p><h2 id="n-title">Three stages of the same application</h2>
-      <p class="section-intro">Each project includes the changes from the preceding stage. Expand a narrative to read it here, or download a copy.</p>
-<article><p class="section-label">ENHANCEMENT 1</p><h3>Software Design and Engineering</h3><p>Separate stock adjustments from the Android screen and test the workflow with a substitute repository.</p><p><a href="files/CS499-Design.zip">Download stage 1 source (ZIP)</a></p><p class="links"><a href="files/01-Software-Design.docx">Software Design and Engineering (Word)</a> · <a href="files/01-Software-Design.pdf">Software Design and Engineering (PDF)</a></p><details><summary>Read narrative 1 on this page</summary><div class="story"><p>I developed InventoryManager in 2026 for CS 360, Mobile Architecture and Programming. The original Java application let Android users sign in, search inventory, adjust quantities, and request out-of-stock text notifications. I selected it for my capstone because I could improve a workflow I already understood and check whether the changes preserved behavior that mattered to users.</p>
-<h4>Separating stock adjustments from the screen</h4>
-<p>In the original version, changing a quantity required following both screen code and database operations in InventoryActivity. My code review identified that coupling as a problem. In my enhancement plan, I used pseudocode to follow an adjustment from the user’s request through validation, storage, and the screen refresh. That helped me decide which responsibilities could move out of the activity.</p>
-<p>I introduced InventoryViewModel, InventoryService, and an InventoryRepository interface. The activity calls the ViewModel, the ViewModel delegates work to the service, and a SQLite implementation provides database access. Passing the repository into the service constructor let me substitute an in-memory implementation for tests. I defined distinct results so the screen could explain a missing item, an invalid quantity, or a failed update.</p>
-<p>The extra classes made the first change more involved. I ran into Java scope and brace errors while preserving the SMS workflow. Making smaller changes helped me isolate those problems. Once the app compiled, I still needed to verify that the screen refreshed and a decrease to zero triggered the expected notification behavior. I checked those paths in the emulator, including replenishing an item after it reached zero.</p>
-<h4>What I learned from testing</h4>
-<p>Seven stock-adjustment tests passed at this milestone. The adjustment tests covered successful changes and failure cases such as removing too much stock, a missing item, integer overflow, and a failed write. Using a fake repository helped me isolate the service rules, but it could tell me very little about a real database failure.</p>
-<p>My instructor highlighted the separation of responsibilities and the tests for both successful and rejected adjustments. I kept that separation in the later enhancements. One responsibility did move, though. In the final version, the repository validates the current quantity inside the same SQLite transaction that records the adjustment. The screen still receives a result it can explain to the user. The database tests now check what happens if one of the writes fails.</p>
-<p>The SMS decision still uses the quantity displayed before the adjustment. A future change could use the committed before-and-after values to avoid relying on a potentially stale display.</p>
-<h4>Course outcomes</h4>
-<p>I met my design and implementation goals for Outcomes 3 and 4 by weighing the cost of more classes against independent testing and reuse. Validation and parameterized access support Outcome 5. My recorded review and written explanation support Outcome 2. For Outcome 1, the review gave my instructor a way to evaluate the design against the original workflow. The separate project versions let another developer trace how that design evolved.</p>
-<h4>Use of AI</h4>
-<p>I used OpenAI ChatGPT to learn Java and Android concepts, discuss the refactor, review code, troubleshoot errors, and develop unit tests. I implemented and ran the tests and checked the results. I also used ChatGPT to help revise this narrative for the final portfolio.</p>
-</div></details></article>
-<article><p class="section-label">ENHANCEMENT 2</p><h3>Algorithms and Data Structures</h3><p>Rank up to ten shortages and resolve ties consistently at the cutoff.</p><p><a href="files/CS499-Algorithms.zip">Download stage 2 source (ZIP)</a></p><p class="links"><a href="files/02-Algorithms.docx">Algorithms and Data Structures (Word)</a> · <a href="files/02-Algorithms.pdf">Algorithms and Data Structures (PDF)</a></p><details><summary>Read narrative 2 on this page</summary><div class="story"><p>I originally developed InventoryManager in Java and Android Studio for CS 360 in 2026. The app could flag low stock, but someone deciding what to replenish still had to review individual quantities. I chose this application for the algorithms enhancement because it gave me a practical question to answer with a data structure. If the user has time to address ten shortages, which ten should appear?</p>
-<h4>Choosing a ranking rule</h4>
-<p>I defined a shortage as the reorder threshold minus the quantity on hand. An item at or above its threshold has no positive shortage, so I exclude it. I rank larger shortages first and use the lower item ID to break ties. This gives the user a consistent list.</p>
-<p>I considered sorting all qualifying records. That would be straightforward, but I only needed a short list. I used Java’s PriorityQueue as a bounded min-heap. For each eligible item, I insert it and remove the least preferred candidate if the queue exceeds ten. After examining the inventory, I sort the retained candidates for display. I reused the service and repository from the first enhancement to supply data to the ranker.</p>
-<p>The course overview helped me relate that choice to time and space complexity (SNHU Media, 2024). For n input records and a limit k of at least two, ranking takes O(n log k + k log k) time and O(k) auxiliary space. With k fixed at ten, the ranking step takes linear time and constant extra space. The full workflow still builds a list of all n records and retrieves them ordered by name. Streaming unsorted rows into the ranker would be worth considering for a larger inventory.</p>
-<h4>What a failing test taught me</h4>
-<p>My first correction for tied shortages changed the final sort. A test exposed why that was insufficient. If eleven items have the same shortage, one must leave the queue before the display sort runs. To retain the ten lowest IDs, the queue must discard the highest ID among equally low-priority candidates. The display then puts lower IDs first within a tie. Working through that example helped me understand why the two comparators look different.</p>
-<p>I tested empty input, nonpositive shortages, the ten-item limit, ordering, and ties at the cutoff. I also verified in the emulator that the recommendations changed after quantity adjustments. I still want more practice analyzing complexity, especially when a small algorithm is part of a larger data-access workflow.</p>
-<h4>What the recommendation means to a user</h4>
-<p>The list answers a specific question about the number of units needed. For example, a shortage of ten common parts ranks ahead of a shortage of one critical part. That is correct under my rule, but a supervisor may have a good reason to reverse the order. Before expanding the feature, I would ask inventory staff how they weigh criticality and supplier lead time against the number of missing units.</p>
-<h4>Course outcomes</h4>
-<p>I met my primary goals for Outcomes 3 and 4 by comparing algorithms, implementing the ranking rule, and integrating it into the app. Explaining the cutoff case and documenting tests support Outcome 2. Explaining the rule and its limits gives inventory staff a specific design choice to evaluate under Outcome 1. Security under Outcome 5 was outside the main scope of this enhancement and is addressed more directly in the database work.</p>
-<h4>Use of AI</h4>
-<p>I used OpenAI ChatGPT to study priority queues, comparators, and efficiency, review code, troubleshoot errors, and develop tests. AI-generated examples helped me integrate the algorithm. I implemented and ran tests, checked the results, and tested the feature in the emulator. I also used ChatGPT to help revise this narrative for the final portfolio.</p>
-<h4>Reference</h4>
-<p>SNHU Media. (2024, May 23). CS 499 Milestone Four Algorithms and Data Structure [Video]. YouTube. <a href="https://www.youtube.com/watch?v=ypIOVaCmwKo">https://www.youtube.com/watch?v=ypIOVaCmwKo</a></p>
-</div></details></article>
-<article><p class="section-label">ENHANCEMENT 3</p><h3>Databases</h3><p>Save each adjustment and its history together, preserve existing records, and test rollback.</p><p><a href="files/CS499-Final.zip">Download stage 3 source (ZIP, final project)</a></p><p class="links"><a href="files/03-Databases.docx">Databases (Word)</a> · <a href="files/03-Databases.pdf">Databases (PDF)</a></p><details><summary>Read narrative 3 on this page</summary><div class="story"><p>I developed InventoryManager for CS 360 in 2026 using Java, Android Studio, and SQLite. I selected it for the database enhancement because a quantity by itself cannot explain a discrepancy. The first enhancement separated stock adjustments from the screen, and the second used current quantities to recommend restocking. Both depend on the accuracy of the stored count.</p>
-<h4>Keeping the count and its history consistent</h4>
-<p>My original code review identified a gap in how the application handled inventory changes. I added a stock_movements table that records the item, signed change, previous and new quantities, timestamp, and username when available. The history dialog displays the 20 most recent adjustments across all items. Older entries remain in the database.</p>
-<p>I kept a snapshot of the item name and number in each movement. That duplicates some data, but a past entry remains readable even if the item is deleted and its foreign key becomes null. I added an index on item ID and descending timestamp for lookups by item. The current dialog requests all items ordered by timestamp and ID. I would examine its query plan before choosing a separate index for that view.</p>
-<p>A more important decision was what should happen if the quantity update succeeds and the history insert fails. I moved the read, validation, update, and history insert into one SQLite transaction. The operation rejects zero changes, missing items, negative results, and values above the maximum Java integer. It commits only after both writes succeed. This keeps the count and its explanation together.</p>
-<p>I upgraded the schema from version 2 to version 3 without dropping the account or inventory tables. I retained the existing salted password hashing, used parameterized database operations, and configured Android to exclude the inventory database and saved session from supported backups and transfers. Those exclusions reduce the chance of copying sensitive data, but a production deployment would need a secure recovery plan. The history records adjustments and is not a tamper-proof audit log.</p>
-<h4>Testing a failure on purpose</h4>
-<p>The database milestone overview emphasized explaining how the enhancements work together (SNHU Media, 2024). In the feedback for Enhancement Three, my instructor highlighted how the restocking recommendations help users prioritize shortages, how the tests check the ranking, and how the feature connects the repository, service, and interface. That connection is also why the database matters. If a stock adjustment fails, the next recommendation should still use the last successfully saved quantity. The screenshots show a successful adjustment. The rollback test checks that the original quantity survives a failed history write.</p>
-<p>The Android instrumentation tests exercise SQLite directly. I tested a successful adjustment, rejection of a negative result, rollback after a deliberately failed history insert, and an upgrade from a simulated version 2 database. The migration test checks that a user and an inventory record survive and that the upgraded item can accept a recorded adjustment.</p>
-<p>At this milestone, 15 local tests and five Android instrumentation tests passed. Those totals include one standard sample in each suite. I also checked quantity changes and the history dialog in the emulator. The local service tests use a fake repository, so the instrumentation tests provide the more direct evidence for the transaction.</p>
-<p>After one instrumentation run, I discovered that my development emulator’s sample records were gone. I could not establish the cause from the passing results. That experience changed my testing plan. I would use a dedicated test emulator, keep reproducible sample data separately, and verify recovery before testing with records that matter.</p>
-<h4>Course outcomes</h4>
-<p>I met my primary goals for Outcomes 4 and 5 through schema migration, transactional writes, validation, and privacy controls. The storage and recovery trade-offs demonstrate Outcome 3. The screenshots and test explanations support Outcome 2. For Outcome 1, these examples give developers and inventory users a common way to review a discrepancy. The broader teamwork context is in my professional self-assessment.</p>
-<h4>Use of AI</h4>
-<p>I used OpenAI ChatGPT to study database design, migration, transactions, and security, review code, troubleshoot errors, and plan tests. AI-generated examples assisted with movement history, transactional updates, and migration logic. I ran the tests, checked the results, and tested the feature in the emulator. I also used ChatGPT to help revise this narrative for the final portfolio.</p>
-<h4>Reference</h4>
-<p>SNHU Media. (2024, May 23). CS 499 Milestone Five Database [Video]. YouTube. <a href="https://www.youtube.com/watch?v=Is80xDIVkAU">https://www.youtube.com/watch?v=Is80xDIVkAU</a></p>
-<figure><a href="files/history-1.png"><img src="files/history-1.png" loading="lazy" alt="Figure 1. The inventory screen and the corresponding adjustment records in Android Studio’s Database Inspector. Open full-size image."></a><figcaption>Figure 1. The inventory screen and the corresponding adjustment records in Android Studio’s Database Inspector.</figcaption></figure><figure><a href="files/history-2.png"><img src="files/history-2.png" loading="lazy" alt="Figure 2. The history dialog and SQLite rows show the same changes. The latest Capacitor 50 adjustment raises the count from 14 to 15. Open full-size image."></a><figcaption>Figure 2. The history dialog and SQLite rows show the same changes. The latest Capacitor 50 adjustment raises the count from 14 to 15.</figcaption></figure></div></details></article>
-    </div></section>
+    <!-- The two source archives are linked above. These cards link only to the narratives. -->
+    <section class="section section-tinted" id="enhancements" aria-labelledby="n-title">
+      <div class="container">
+        <p class="section-label">03 / ENHANCEMENT NARRATIVES</p>
+        <h2 id="n-title">Three enhancements to InventoryManager</h2>
+        <p class="section-intro">Each narrative follows one stage of the project, from the design choices I made to what I learned through testing.</p>
+        <div class="card-grid">
+          <!-- Enhancement 1. Keep both document paths relative to the files folder. -->
+          <article class="enhancement-card" id="design">
+            <div class="card-number">01 <span>ENGINEERING</span></div>
+            <h3>Software Design and Engineering</h3>
+            <p>I moved stock adjustments out of the Android screen and separated the business rules from database access. That let me test the workflow independently and reuse the design when I added stock history.</p>
+            <div class="card-links">
+              <a href="files/01-Software-Design.pdf" aria-label="Read Software Design and Engineering narrative (PDF)">Read PDF</a>
+              <a href="files/01-Software-Design.docx" download aria-label="Download Software Design and Engineering narrative (Word)">Download Word</a>
+            </div>
+          </article>
+          <!-- Enhancement 2. Keep both document paths relative to the files folder. -->
+          <article class="enhancement-card" id="algorithms">
+            <div class="card-number">02 <span>ALGORITHMS</span></div>
+            <h3>Algorithms and Data Structures</h3>
+            <p>I used a priority queue to rank up to ten inventory shortages. A failing test showed why the tie rule matters both when selecting items and when sorting the results for display.</p>
+            <div class="card-links">
+              <a href="files/02-Algorithms.pdf" aria-label="Read Algorithms and Data Structures narrative (PDF)">Read PDF</a>
+              <a href="files/02-Algorithms.docx" download aria-label="Download Algorithms and Data Structures narrative (Word)">Download Word</a>
+            </div>
+          </article>
+          <!-- Enhancement 3. Keep both document paths relative to the files folder. -->
+          <article class="enhancement-card" id="databases">
+            <div class="card-number">03 <span>DATA</span></div>
+            <h3>Databases</h3>
+            <p>I used a SQLite transaction to save each stock adjustment with its history entry. If the history write fails, the original quantity survives. The app displays the 20 most recent changes.</p>
+            <div class="card-links">
+              <a href="files/03-Databases.pdf" aria-label="Read Databases narrative (PDF)">Read PDF</a>
+              <a href="files/03-Databases.docx" download aria-label="Download Databases narrative (Word)">Download Word</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
   </main>
-  <footer class="site-footer"><div class="container footer-inner"><span>Jester Cruz · CS 499 · December 2026</span><a href="#assessment">Back to the self-assessment ↑</a></div></footer>
-</body></html>
+  <!-- Return to the full introduction from the end of the page. -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Jester Cruz · CS 499 · December 2026</span>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+</body>
+</html>
