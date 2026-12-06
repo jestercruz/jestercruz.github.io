@@ -5,9 +5,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <!-- Explain the page to search engines and browsers. -->
-  <meta name="description" content="CS 499 ePortfolio showcasing completed Android InventoryManager enhancements in software engineering, algorithms, and databases, with code review and narratives.">
+  <meta name="description" content="Jester Cruz’s professional self-assessment, Android inventory application, recorded code review, and three CS 499 enhancement narratives.">
   <meta name="theme-color" content="#0b1728">
-  <title>Computer Science ePortfolio | CS 499</title>
+  <title>Jester Cruz | Computer Science ePortfolio</title>
   <!-- Load the stylesheet from the same GitHub Pages repository. -->
   <link rel="stylesheet" href="styles.css">
 </head>
@@ -18,211 +18,110 @@
   <!-- Keep all capstone sections accessible from one responsive navigation menu. -->
   <header class="site-header">
     <div class="container nav-layout">
-      <a class="brand" href="#top" aria-label="Computer Science ePortfolio home">
+      <a class="brand" href="#assessment" aria-label="Computer Science ePortfolio home">
         <span class="brand-icon" aria-hidden="true">CS</span>
         <span>Computer Science <strong>ePortfolio</strong></span>
       </a>
       <nav aria-label="Primary navigation">
-        <a href="#about">About</a>
-        <a href="#project">Project</a>
-        <a href="#code-review">Code Review</a>
-        <a href="#enhancements">Enhancements</a>
-        <a href="#roadmap">Roadmap</a>
+        <a href="#assessment">Self-assessment</a><a href="#project">Source code</a><a href="#review">Code review</a><a href="#enhancements">Narratives</a>
       </nav>
     </div>
   </header>
-
   <main id="main-content">
-    <!-- Introduce the portfolio's purpose and provide an immediate project link. -->
-    <section class="hero" id="top" aria-labelledby="hero-title">
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span> SNHU · CS 499 Capstone</p>
-          <!-- Display the portfolio owner's name and concise professional direction. -->
-          <h1 id="hero-title">Jester Cruz</h1>
-          <p class="hero-subtitle">From hardware debugging to software engineering.</p>
-          <div class="hero-actions">
-            <a class="button button-primary" href="#project">Explore the project <span aria-hidden="true">↗</span></a>
-            <a class="button button-secondary" href="#enhancements">View enhancements</a>
-          </div>
-          <p class="hero-note">Bachelor of Science in Computer Science · Southern New Hampshire University</p>
-        </div>
-        <!-- Summarize the three completed enhancements without inventing metrics or screenshots. -->
-        <aside class="hero-panel" aria-label="Capstone development overview">
-          <div class="panel-heading"><span class="panel-mark" aria-hidden="true"></span> Capstone progress <span class="panel-label">ENHANCED</span></div>
-          <div class="panel-rule"></div>
-          <p class="panel-project">InventoryManager</p>
-          <p class="panel-description">One Android application. Three connected areas of improvement.</p>
-          <ol class="mini-steps">
-            <li><span class="step-index">01</span><span>Software engineering and design<small>Maintainable architecture</small></span></li>
-            <li><span class="step-index">02</span><span>Algorithms and data structures<small>Restocking prioritization</small></span></li>
-            <li><span class="step-index">03</span><span>Databases<small>Reliable inventory history</small></span></li>
-          </ol>
-          <div class="panel-footer">All three enhancements are implemented and tested; narratives are available below.</div>
-        </aside>
-      </div>
-    </section>
-
-    <!-- Provide a short introduction appropriate for an academic and employer audience. -->
-    <section class="section about-section" id="about" aria-labelledby="about-title">
-      <div class="container about-grid">
-        <div>
-          <p class="section-label">01 / ABOUT</p>
-          <h2 id="about-title">From understanding code to improving systems.</h2>
-        </div>
-        <div class="body-copy">
-          <p>I am completing my Bachelor of Science in Computer Science at Southern New Hampshire University. My interests include application development, software design, automation, and solving real-world problems through technology.</p>
-          <p>This portfolio documents how I reviewed the original application, evaluated design trade-offs, tested changes, and improved its architecture, algorithms, and data integrity.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- Identify the real source artifact and clearly distinguish existing work from future changes. -->
-    <section class="section section-tinted" id="project" aria-labelledby="project-title">
-      <div class="container">
-        <p class="section-label">02 / FEATURED ARTIFACT</p>
-        <div class="section-head">
-          <div>
-            <h2 id="project-title">InventoryManager</h2>
-            <p class="section-subtitle">Android inventory tracking application</p>
-          </div>
-          <span class="pill">Original artifact · CS 360</span>
-        </div>
-        <div class="project-card">
-          <div class="project-symbol" aria-hidden="true">
-            <svg viewBox="0 0 120 120" fill="none" role="presentation">
-              <rect x="22" y="35" width="76" height="67" rx="9" stroke="currentColor" stroke-width="3"/>
-              <path d="M22 52h76M60 52v50M42 35V24h36v11" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
-              <path d="M35 70h12M73 70h12M35 83h12M73 83h12" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
-            </svg>
-          </div>
-          <div class="project-content">
-            <h3>Improving a foundation built in CS 360</h3>
-            <p>InventoryManager was developed during CS 360: Mobile Architecture and Programming. I selected it for this capstone because inventory tracking provides meaningful opportunities to improve application structure, introduce efficient processing, and strengthen data storage.</p>
-            <div class="tech-list" aria-label="Project technologies">
-              <span>Java</span><span>Android Studio</span><span>SQLite</span>
-            </div>
-            <p class="project-footnote">The enhancement narratives are publicly available below. Source-code links point to a private repository and require access permission.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Create a dedicated section for the CS 499 code review. -->
-    <section class="section" id="code-review" aria-labelledby="code-review-title">
-      <!-- Reuse the site's existing container for consistent spacing. -->
-      <div class="container">
-        <p class="section-label">CODE REVIEW / MODULE FOUR</p>
-        <h2 id="code-review-title">Reviewing the Original InventoryManager</h2>
-    
-        <!-- Explain the purpose of the recorded review. -->
-        <p class="section-intro">
-          Before implementing the enhancements, I conducted a code review of
-          InventoryManager, originally developed for CS 360: Mobile Architecture
-          and Programming.
-        </p>
-    
-        <!-- Connect the review to the subsequent enhancement work. -->
-        <p>
-          The review examined the application's existing functionality,
-          architecture, inventory management, and data handling. I identified
-          opportunities to improve maintainability, algorithmic efficiency,
-          database integrity, and security. These findings guided the three
-          enhancements presented in this portfolio.
-        </p>
-
-        <!-- Link to the original CS 499 code-review recording. -->
-        <p>
-          <!-- Reuse the website's existing button styling. -->
-          <a class="button button-primary"
-             href="https://youtu.be/XuXaRn5sp_Y"
-             target="_blank"
-             rel="noopener noreferrer">
-            Watch My Code Review
-            <span aria-hidden="true">↗</span>
-          </a>
-        </p>
-
-      </div>
-    </section>
-
-    <!-- Match the assignment's exact three enhancement categories. -->
-    <section class="section" id="enhancements" aria-labelledby="enhancements-title">
-      <div class="container">
-        <p class="section-label">03 / COMPLETED ENHANCEMENTS</p>
-        <h2 id="enhancements-title">Three connected improvements to InventoryManager.</h2>
-        <p class="section-intro">These completed enhancements build on one Android application and demonstrate distinct computing competencies. Each narrative explains the design choices, tests, and lessons learned.</p>
-        <div class="card-grid">
-          <!-- Enhancement One: Describe the completed architectural refactor and link its narrative. -->
-          <article class="enhancement-card">
-            <div class="card-number">01 <span>ENGINEERING</span></div>
-            <h3>Software Engineering &amp; Design</h3>
-            <p>Refactored inventory adjustments into a ViewModel, service, and repository architecture. Added input validation, clearer error handling, and unit tests to make business logic easier to maintain and verify.</p>
-            <!-- The course repository is private; only authorized viewers can open the branch. -->
-            <p><a href="https://github.com/jestercruz/InventoryManager-CS499/tree/module3-software-design" target="_blank" rel="noopener noreferrer">View Source (Access Required)</a></p>
-            <!-- Open the published enhancement narrative in a separate tab. -->
-            <p><a href="software-engineering-narrative.pdf" target="_blank" rel="noopener noreferrer">Read Enhancement One Narrative (PDF)</a></p>
-            <div class="card-bottom">Completed · Narrative published</div>
-          </article>
-
-          <!-- Enhancement Two: Showcase restocking prioritization and its supporting narrative. -->
-          <article class="enhancement-card">
-            <div class="card-number">02 <span>ALGORITHMS</span></div>
-            <h3>Algorithms &amp; Data Structures</h3>
-            <p>Implemented a bounded priority queue to identify the ten most urgent inventory shortages. Added deterministic tie-breaking, complexity analysis, and automated tests for correctness and edge cases.</p>
-            <!-- The algorithm implementation is in a private, milestone-specific branch. -->
-            <p><a href="https://github.com/jestercruz/InventoryManager-CS499/tree/module4-algorithms" target="_blank" rel="noopener noreferrer">View Source (Access Required)</a></p>
-            <!-- Use the PDF filename confirmed in the GitHub Pages repository. -->
-            <p><a href="algorithms-narrative.pdf" target="_blank" rel="noopener noreferrer">Read Enhancement Two Narrative (PDF)</a></p>
-            <div class="card-bottom">Completed · Narrative published</div>
-          </article>
-
-          <!-- Enhancement Three: Showcase durable stock updates and movement history. -->
-          <article class="enhancement-card">
-            <div class="card-number">03 <span>DATA</span></div>
-            <h3>Databases</h3>
-            <p>Extended SQLite with a stock-movement history, indexed retrieval, and non-destructive schema migration. Used transactions to keep quantity updates and history entries consistent, with tests for rollback and data integrity.</p>
-            <!-- The database implementation is in a private, milestone-specific branch. -->
-            <p><a href="https://github.com/jestercruz/InventoryManager-CS499/tree/module5-database" target="_blank" rel="noopener noreferrer">View Source (Access Required)</a></p>
-            <!-- Use the PDF filename confirmed in the GitHub Pages repository. -->
-            <p><a href="database-narrative.pdf" target="_blank" rel="noopener noreferrer">Read Enhancement Three Narrative (PDF)</a></p>
-            <div class="card-bottom">Completed · Narrative published</div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Track published portfolio materials and remaining capstone deliverables. -->
-    <section class="section section-tinted" id="roadmap" aria-labelledby="roadmap-title">
-      <div class="container">
-        <p class="section-label">04 / PUBLICATION STATUS</p>
-        <h2 id="roadmap-title">Published work and next steps</h2>
-        <p class="section-intro">The code-review video and all three enhancement narratives are published. The professional self-assessment remains to be completed.</p>
-        
-        <!-- Show the current publication status of each capstone deliverable. -->
-        <div class="deliverables" aria-label="Capstone portfolio publication status">
-          <!-- The recorded code-review video is linked from the Code Review section. -->
-          <div><span class="deliverable-check" aria-hidden="true">✓</span><span>Code-review video</span><strong>Published</strong></div>
-          <!-- All three narrative PDFs are now uploaded to this GitHub Pages repository. -->
-          <div><span class="deliverable-check" aria-hidden="true">✓</span><span>Software engineering narrative</span><strong>Published</strong></div>
-          <div><span class="deliverable-check" aria-hidden="true">✓</span><span>Algorithms narrative</span><strong>Published</strong></div>
-          <div><span class="deliverable-check" aria-hidden="true">✓</span><span>Database narrative</span><strong>Published</strong></div>
-          <!-- This coursework repository stays private by the portfolio owner's choice. -->
-          <div><span class="deliverable-check" aria-hidden="true">→</span><span>Source code repository</span><strong>Private</strong></div>
-          <!-- Do not mark the final self-assessment as complete before it is written and published. -->
-          <div><span class="deliverable-check" aria-hidden="true">→</span><span>Professional self-assessment</span><strong>Planned</strong></div>
-        </div>
-
-      </div>
-    </section>
+    <!-- Lead with the assessment so the reader meets the author before the project. -->
+    <section id="assessment" aria-labelledby="intro">
+      <div class="hero"><div class="container opening">
+        <p class="eyebrow">Southern New Hampshire University · CS 499</p>
+        <h1>Jester Cruz</h1><p class="hero-subtitle">From hardware debugging to software engineering</p>
+      </div></div>
+      <div class="container reading"><h2 id="intro">Professional Self-Assessment</h2>
+<p class="links"><a href="files/Professional-Self-Assessment.docx">Professional Self-Assessment (Word)</a> · <a href="files/Professional-Self-Assessment.pdf">Professional Self-Assessment (PDF)</a></p><p>When a circuit board fails a test, one of the first things I want to know is what the test actually measured. A failure tells me where to start looking. It can take several more measurements to determine what went wrong and whether a repair corrected it. Working as a debug technician taught me to make that distinction. My computer science coursework at Southern New Hampshire University taught me to apply that reasoning to software. I can also design the system to make failures easier to investigate.</p>
+<h3>Working with people who need different answers</h3>
+<p>One example of collaboration (Outcome 1) comes from troubleshooting a unit after a tester shared its alarm history. I compared the reported antenna fault with voltage and cable continuity measurements. Those readings narrowed the investigation, but they could not establish whether the unit received a usable signal. That distinction matters when a tester, technician, and engineer have to decide what to check next or whether replacing a part is justified.</p>
+<p>In CS 499, I practiced making my own work available for that kind of review. I recorded a walkthrough of the original application, explained where responsibilities overlapped, and identified safeguards worth keeping. My instructor highlighted how clearly I connected the code to its behavior across all three categories. In this portfolio, I carry that approach forward by pairing each design decision with evidence a reviewer can inspect.</p>
+<p>What I explain depends on who needs to make the decision (Outcome 2). A developer reviewing my restocking algorithm needs to know which item the code removes when two shortages tie. An inventory manager needs to know whether a large shortage should take priority over a smaller shortage of a critical part. In the feedback for Enhancement Three, my instructor highlighted how the ranked list helps users decide what to replenish. I explain the limits of that rule in the algorithms narrative so readers can judge whether it fits their inventory needs.</p>
+<h3>What changed during my degree</h3>
+<p>In CS 465, I worked on the Travlr application as its trip data moved from a JSON file to MongoDB and became available through an Express API. When a request returned an empty list, I could use Postman to inspect the response separately from the page that displayed it. That experience gave me a practical reason to separate presentation, request handling, and database access. Each boundary gave me another place to check my assumptions.</p>
+<p>In CS 410, tracing assembly instructions back to C++ helped me understand what the computer actually does with a comparison or a branch. In CS 405, working through integer overflow and input validation made me more careful about the assumptions behind even a simple calculation. I now ask what happens at the largest allowed value, what an unexpected input could change, and where a rule must be enforced if a user bypasses the interface.</p>
+<p>Studying data structures also changed the questions I ask before writing code. If someone needs only a few results, sorting every record may do unnecessary work. I have learned to consider how much data I must examine, how much I need to keep, and what should happen when two results have equal priority. I want to keep improving my ability to explain those trade-offs and verify them with tests.</p>
+<h3>How the portfolio fits together</h3>
+<p>I chose one application so a reader could follow a stock change from the screen to the database and see how it affects restocking. I built InventoryManager in Java for CS 360. The original Android app could tell a user how many parts were on hand. In CS 499, I wanted to answer two questions I would ask at the bench. Which parts should I replenish first? If a count looks wrong, how did it get there?</p>
+<p>The code review explains my starting point. My first enhancement demonstrates software engineering practice (Outcome 4). I separated stock adjustments from the Android screen using a ViewModel, a service, and a repository interface. My instructor highlighted how this separation improved testability. I kept the repository interface when I added stock history, which let me change how SQLite saved an adjustment while keeping that logic out of the screen.</p>
+<p>For the second enhancement, I weighed two ranking strategies (Outcome 3). A bounded priority queue selects up to ten of the largest shortages without a full sort by shortage. A test exposed a mistake in how I handled ties. I had changed the order in which the results appeared, but the priority queue could already have discarded an item that belonged in the list. I corrected the selection rule so lower item IDs survive a tie at the cutoff. That bug taught me to test which records make it into a result as well as the order in which they appear.</p>
+<p>I applied a security mindset (Outcome 5) to the third enhancement. A failed write could leave a misleading count. SQLite now saves the adjustment and its history entry in one transaction. If the history insert fails, the quantity change rolls back. I used bound query parameters to keep input separate from SQL and added a migration that preserves existing version 2 records. I configured Android backup exclusions for the database and saved session. This reduces exposure, but I would need a secure recovery plan before deployment.</p>
+<p>At the database milestone, 14 project-specific local tests and four project-specific Android tests passed. One test forced the history write to fail and verified that the original quantity survived. The database screenshots let a reader compare what the user sees with what SQLite stored.</p>
+<h3>Where I want to take this work</h3>
+<p>Building this portfolio made me more comfortable explaining what I would change in my own earlier work. I am pursuing software engineering roles where my experience with electronics, testing, and troubleshooting can help me build dependable applications, particularly in automation and systems that interact with hardware. I also plan to study artificial intelligence at the graduate level. Whatever the application, I want the next person investigating a problem to have enough evidence to understand what happened and decide what to do next.</p>
+<h3>Use of AI</h3>
+<p>I used OpenAI ChatGPT to help draft and organize this self-assessment, compare the project versions, revise code comments, and review the portfolio against the course rubric. The enhancement narratives describe how I used it during development.</p>
+</div></section> 
+    <!-- Serve the original and final snapshots here so access survives repository privacy changes. -->
+    <section class="section section-tinted" id="project" aria-labelledby="source-title"><div class="container">
+      <p class="section-label">01 / SOURCE CODE</p><h2 id="source-title">InventoryManager</h2>
+      <p class="section-intro">Compare the original Java and SQLite Android project with the final version containing all three enhancements. Extract each ZIP separately and open the folder containing settings.gradle in Android Studio. Use a separate emulator for testing.</p>
+      <div class="actions"><a class="button button-primary" href="files/CS360-Original.zip">Original CS 360 project (ZIP)</a>
+      <a class="button button-primary" href="files/CS499-Final.zip">Final CS 499 project (ZIP)</a></div>
+    </div></section>
+    <!-- Keep the recording separate from the later implementation evidence. -->
+    <section class="section" id="review" aria-labelledby="video-title"><div class="container">
+      <p class="section-label">02 / CODE REVIEW · MILESTONE ONE</p><h2 id="video-title">Reviewing the original application</h2>
+      <p class="section-intro">I recorded this review before making the enhancements. It introduces the original workflow, the problems I identified, and the changes I planned. The narratives below explain how those plans developed during implementation.</p>
+      <a class="button button-primary" href="https://youtu.be/XuXaRn5sp_Y">Watch the code review on YouTube · 23 min 16 sec</a>
+    </div></section>
+    <!-- Let readers open each narrative inline or download the same material. -->
+    <section class="section section-tinted" id="enhancements" aria-labelledby="n-title"><div class="container">
+      <p class="section-label">03 / ENHANCEMENT NARRATIVES</p><h2 id="n-title">Three stages of the same application</h2>
+      <p class="section-intro">Each project includes the changes from the preceding stage. Expand a narrative to read it here, or download a copy.</p>
+<article><p class="section-label">ENHANCEMENT 1</p><h3>Software Design and Engineering</h3><p>Separate stock adjustments from the Android screen and test the workflow with a substitute repository.</p><p><a href="files/CS499-Design.zip">Download stage 1 source (ZIP)</a></p><p class="links"><a href="files/01-Software-Design.docx">Software Design and Engineering (Word)</a> · <a href="files/01-Software-Design.pdf">Software Design and Engineering (PDF)</a></p><details><summary>Read narrative 1 on this page</summary><div class="story"><p>I developed InventoryManager in 2026 for CS 360, Mobile Architecture and Programming. The original Java application let Android users sign in, search inventory, adjust quantities, and request out-of-stock text notifications. I selected it for my capstone because I could improve a workflow I already understood and check whether the changes preserved behavior that mattered to users.</p>
+<h4>Separating stock adjustments from the screen</h4>
+<p>In the original version, changing a quantity required following both screen code and database operations in InventoryActivity. My code review identified that coupling as a problem. In my enhancement plan, I used pseudocode to follow an adjustment from the user’s request through validation, storage, and the screen refresh. That helped me decide which responsibilities could move out of the activity.</p>
+<p>I introduced InventoryViewModel, InventoryService, and an InventoryRepository interface. The activity calls the ViewModel, the ViewModel delegates work to the service, and a SQLite implementation provides database access. Passing the repository into the service constructor let me substitute an in-memory implementation for tests. I defined distinct results so the screen could explain a missing item, an invalid quantity, or a failed update.</p>
+<p>The extra classes made the first change more involved. I ran into Java scope and brace errors while preserving the SMS workflow. Making smaller changes helped me isolate those problems. Once the app compiled, I still needed to verify that the screen refreshed and a decrease to zero triggered the expected notification behavior. I checked those paths in the emulator, including replenishing an item after it reached zero.</p>
+<h4>What I learned from testing</h4>
+<p>Seven stock-adjustment tests passed at this milestone. The adjustment tests covered successful changes and failure cases such as removing too much stock, a missing item, integer overflow, and a failed write. Using a fake repository helped me isolate the service rules, but it could tell me very little about a real database failure.</p>
+<p>My instructor highlighted the separation of responsibilities and the tests for both successful and rejected adjustments. I kept that separation in the later enhancements. One responsibility did move, though. In the final version, the repository validates the current quantity inside the same SQLite transaction that records the adjustment. The screen still receives a result it can explain to the user. The database tests now check what happens if one of the writes fails.</p>
+<p>The SMS decision still uses the quantity displayed before the adjustment. A future change could use the committed before-and-after values to avoid relying on a potentially stale display.</p>
+<h4>Course outcomes</h4>
+<p>I met my design and implementation goals for Outcomes 3 and 4 by weighing the cost of more classes against independent testing and reuse. Validation and parameterized access support Outcome 5. My recorded review and written explanation support Outcome 2. For Outcome 1, the review gave my instructor a way to evaluate the design against the original workflow. The separate project versions let another developer trace how that design evolved.</p>
+<h4>Use of AI</h4>
+<p>I used OpenAI ChatGPT to learn Java and Android concepts, discuss the refactor, review code, troubleshoot errors, and develop unit tests. I implemented and ran the tests and checked the results. I also used ChatGPT to help revise this narrative for the final portfolio.</p>
+</div></details></article>
+<article><p class="section-label">ENHANCEMENT 2</p><h3>Algorithms and Data Structures</h3><p>Rank up to ten shortages and resolve ties consistently at the cutoff.</p><p><a href="files/CS499-Algorithms.zip">Download stage 2 source (ZIP)</a></p><p class="links"><a href="files/02-Algorithms.docx">Algorithms and Data Structures (Word)</a> · <a href="files/02-Algorithms.pdf">Algorithms and Data Structures (PDF)</a></p><details><summary>Read narrative 2 on this page</summary><div class="story"><p>I originally developed InventoryManager in Java and Android Studio for CS 360 in 2026. The app could flag low stock, but someone deciding what to replenish still had to review individual quantities. I chose this application for the algorithms enhancement because it gave me a practical question to answer with a data structure. If the user has time to address ten shortages, which ten should appear?</p>
+<h4>Choosing a ranking rule</h4>
+<p>I defined a shortage as the reorder threshold minus the quantity on hand. An item at or above its threshold has no positive shortage, so I exclude it. I rank larger shortages first and use the lower item ID to break ties. This gives the user a consistent list.</p>
+<p>I considered sorting all qualifying records. That would be straightforward, but I only needed a short list. I used Java’s PriorityQueue as a bounded min-heap. For each eligible item, I insert it and remove the least preferred candidate if the queue exceeds ten. After examining the inventory, I sort the retained candidates for display. I reused the service and repository from the first enhancement to supply data to the ranker.</p>
+<p>The course overview helped me relate that choice to time and space complexity (SNHU Media, 2024). For n input records and a limit k of at least two, ranking takes O(n log k + k log k) time and O(k) auxiliary space. With k fixed at ten, the ranking step takes linear time and constant extra space. The full workflow still builds a list of all n records and retrieves them ordered by name. Streaming unsorted rows into the ranker would be worth considering for a larger inventory.</p>
+<h4>What a failing test taught me</h4>
+<p>My first correction for tied shortages changed the final sort. A test exposed why that was insufficient. If eleven items have the same shortage, one must leave the queue before the display sort runs. To retain the ten lowest IDs, the queue must discard the highest ID among equally low-priority candidates. The display then puts lower IDs first within a tie. Working through that example helped me understand why the two comparators look different.</p>
+<p>I tested empty input, nonpositive shortages, the ten-item limit, ordering, and ties at the cutoff. I also verified in the emulator that the recommendations changed after quantity adjustments. I still want more practice analyzing complexity, especially when a small algorithm is part of a larger data-access workflow.</p>
+<h4>What the recommendation means to a user</h4>
+<p>The list answers a specific question about the number of units needed. For example, a shortage of ten common parts ranks ahead of a shortage of one critical part. That is correct under my rule, but a supervisor may have a good reason to reverse the order. Before expanding the feature, I would ask inventory staff how they weigh criticality and supplier lead time against the number of missing units.</p>
+<h4>Course outcomes</h4>
+<p>I met my primary goals for Outcomes 3 and 4 by comparing algorithms, implementing the ranking rule, and integrating it into the app. Explaining the cutoff case and documenting tests support Outcome 2. Explaining the rule and its limits gives inventory staff a specific design choice to evaluate under Outcome 1. Security under Outcome 5 was outside the main scope of this enhancement and is addressed more directly in the database work.</p>
+<h4>Use of AI</h4>
+<p>I used OpenAI ChatGPT to study priority queues, comparators, and efficiency, review code, troubleshoot errors, and develop tests. AI-generated examples helped me integrate the algorithm. I implemented and ran tests, checked the results, and tested the feature in the emulator. I also used ChatGPT to help revise this narrative for the final portfolio.</p>
+<h4>Reference</h4>
+<p>SNHU Media. (2024, May 23). CS 499 Milestone Four Algorithms and Data Structure [Video]. YouTube. <a href="https://www.youtube.com/watch?v=ypIOVaCmwKo">https://www.youtube.com/watch?v=ypIOVaCmwKo</a></p>
+</div></details></article>
+<article><p class="section-label">ENHANCEMENT 3</p><h3>Databases</h3><p>Save each adjustment and its history together, preserve existing records, and test rollback.</p><p><a href="files/CS499-Final.zip">Download stage 3 source (ZIP, final project)</a></p><p class="links"><a href="files/03-Databases.docx">Databases (Word)</a> · <a href="files/03-Databases.pdf">Databases (PDF)</a></p><details><summary>Read narrative 3 on this page</summary><div class="story"><p>I developed InventoryManager for CS 360 in 2026 using Java, Android Studio, and SQLite. I selected it for the database enhancement because a quantity by itself cannot explain a discrepancy. The first enhancement separated stock adjustments from the screen, and the second used current quantities to recommend restocking. Both depend on the accuracy of the stored count.</p>
+<h4>Keeping the count and its history consistent</h4>
+<p>My original code review identified a gap in how the application handled inventory changes. I added a stock_movements table that records the item, signed change, previous and new quantities, timestamp, and username when available. The history dialog displays the 20 most recent adjustments across all items. Older entries remain in the database.</p>
+<p>I kept a snapshot of the item name and number in each movement. That duplicates some data, but a past entry remains readable even if the item is deleted and its foreign key becomes null. I added an index on item ID and descending timestamp for lookups by item. The current dialog requests all items ordered by timestamp and ID. I would examine its query plan before choosing a separate index for that view.</p>
+<p>A more important decision was what should happen if the quantity update succeeds and the history insert fails. I moved the read, validation, update, and history insert into one SQLite transaction. The operation rejects zero changes, missing items, negative results, and values above the maximum Java integer. It commits only after both writes succeed. This keeps the count and its explanation together.</p>
+<p>I upgraded the schema from version 2 to version 3 without dropping the account or inventory tables. I retained the existing salted password hashing, used parameterized database operations, and configured Android to exclude the inventory database and saved session from supported backups and transfers. Those exclusions reduce the chance of copying sensitive data, but a production deployment would need a secure recovery plan. The history records adjustments and is not a tamper-proof audit log.</p>
+<h4>Testing a failure on purpose</h4>
+<p>The database milestone overview emphasized explaining how the enhancements work together (SNHU Media, 2024). In the feedback for Enhancement Three, my instructor highlighted how the restocking recommendations help users prioritize shortages, how the tests check the ranking, and how the feature connects the repository, service, and interface. That connection is also why the database matters. If a stock adjustment fails, the next recommendation should still use the last successfully saved quantity. The screenshots show a successful adjustment. The rollback test checks that the original quantity survives a failed history write.</p>
+<p>The Android instrumentation tests exercise SQLite directly. I tested a successful adjustment, rejection of a negative result, rollback after a deliberately failed history insert, and an upgrade from a simulated version 2 database. The migration test checks that a user and an inventory record survive and that the upgraded item can accept a recorded adjustment.</p>
+<p>At this milestone, 15 local tests and five Android instrumentation tests passed. Those totals include one standard sample in each suite. I also checked quantity changes and the history dialog in the emulator. The local service tests use a fake repository, so the instrumentation tests provide the more direct evidence for the transaction.</p>
+<p>After one instrumentation run, I discovered that my development emulator’s sample records were gone. I could not establish the cause from the passing results. That experience changed my testing plan. I would use a dedicated test emulator, keep reproducible sample data separately, and verify recovery before testing with records that matter.</p>
+<h4>Course outcomes</h4>
+<p>I met my primary goals for Outcomes 4 and 5 through schema migration, transactional writes, validation, and privacy controls. The storage and recovery trade-offs demonstrate Outcome 3. The screenshots and test explanations support Outcome 2. For Outcome 1, these examples give developers and inventory users a common way to review a discrepancy. The broader teamwork context is in my professional self-assessment.</p>
+<h4>Use of AI</h4>
+<p>I used OpenAI ChatGPT to study database design, migration, transactions, and security, review code, troubleshoot errors, and plan tests. AI-generated examples assisted with movement history, transactional updates, and migration logic. I ran the tests, checked the results, and tested the feature in the emulator. I also used ChatGPT to help revise this narrative for the final portfolio.</p>
+<h4>Reference</h4>
+<p>SNHU Media. (2024, May 23). CS 499 Milestone Five Database [Video]. YouTube. <a href="https://www.youtube.com/watch?v=Is80xDIVkAU">https://www.youtube.com/watch?v=Is80xDIVkAU</a></p>
+<figure><a href="files/history-1.png"><img src="files/history-1.png" loading="lazy" alt="Figure 1. The inventory screen and the corresponding adjustment records in Android Studio’s Database Inspector. Open full-size image."></a><figcaption>Figure 1. The inventory screen and the corresponding adjustment records in Android Studio’s Database Inspector.</figcaption></figure><figure><a href="files/history-2.png"><img src="files/history-2.png" loading="lazy" alt="Figure 2. The history dialog and SQLite rows show the same changes. The latest Capacitor 50 adjustment raises the count from 14 to 15. Open full-size image."></a><figcaption>Figure 2. The history dialog and SQLite rows show the same changes. The latest Capacitor 50 adjustment raises the count from 14 to 15.</figcaption></figure></div></details></article>
+    </div></section>
   </main>
-
-  <!-- Keep the footer simple and independent of any personal contact information. -->
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <span>CS 499 · Computer Science ePortfolio</span>
-      <span>Built with HTML and CSS · Hosted on GitHub Pages</span>
-    </div>
-  </footer>
-</body>
-</html>
+  <footer class="site-footer"><div class="container footer-inner"><span>Jester Cruz · CS 499 · December 2026</span><a href="#assessment">Back to the self-assessment ↑</a></div></footer>
+</body></html>
